@@ -1,4 +1,4 @@
 dependencies:
   e_latch:
     override_path: "../../../"
-  supcik/status_led: "^2.0.0"
+  supcik/status_led: "^3.0.2"

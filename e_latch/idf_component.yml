@@ -1,4 +1,4 @@
-version: 1.0.2
+version: 2.2.0
 description: electric latch component for ESP-IDF
 maintainers:
   - Jacques Supcik <jacques@supcik.net>
